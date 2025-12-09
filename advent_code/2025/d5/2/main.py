@@ -52,7 +52,7 @@ def main(filename: Path):
         changed = 0
         n = len(ranges)
         idx = 0
-        print(ranges)
+        print("update!")
         while idx < n - 1:
             if ranges[idx][1] >= ranges[idx+1][0]:
                 ranges[idx][1] = max(ranges[idx+1][1], ranges[idx][1])
@@ -60,7 +60,6 @@ def main(filename: Path):
                 n = n - 1
                 changed = 1
             idx = idx + 1
-        print(ranges)
 
     total = 0
     for entry in ranges:
